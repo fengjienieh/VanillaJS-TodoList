@@ -1,10 +1,12 @@
-##VanillaJS-TodoList
+## VanillaJS-TodoList
+
 A simple persistent Todo List web app built with HTML, CSS, and vanilla JavaScript.
 Supports adding, deleting, marking tasks as done, and saving data in local storage.
 
 ---
 
-##Features
+## Features
+
 - Add new tasks
 - Mark tasks as done / undone
 - Delete tasks
@@ -12,14 +14,16 @@ Supports adding, deleting, marking tasks as done, and saving data in local stora
 
 ---
 
-##Tech Stack
+## Tech Stack
+
 - HTML5
 - CSS3
 - Vanilla JavaScript
 
 ---
 
-##This project was built to practice:
+## This project was built to practice:
+
 - DOM manipulation
 - Event handling
 - Data-driven UI concept
@@ -28,12 +32,13 @@ Supports adding, deleting, marking tasks as done, and saving data in local stora
 
 ---
 
-##Preview  
+## Preview  
 
 ![alt text](preview.png)
 
 ---
 
-##How to Run
+## How to Run
+
 - Download or clone the project
 - Open `index.html` in your browser

@@ -5,7 +5,7 @@ body{
 }
 
 #newTaskInput{
-    height: 60px;
+    height: 50px;
     width: 300px;
     font-size: 20px;
     border: none;
@@ -16,7 +16,7 @@ body{
 
 #newTaskBtn{
     width: 80px;
-    height: 60px;
+    height: 50px;
     margin: 15px;
     font-size: 20px;
     border-radius: 5px;
@@ -26,10 +26,32 @@ body{
     cursor: pointer;
 }
 
+#filter{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 415px;
+}
+
+#filter p{
+    font-size: 18px;
+}
+
+#sortBtn{
+    margin-left: 210px;
+    width: 46px;
+    height: 28px;
+    font-size: 15px;
+    border-radius: 3px;
+    background-color: white;
+    border: 1px, solid, rgb(170, 170, 170);
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.178);
+    cursor: pointer;
+}
+
 .taskP{
     width: 265px;
     font-size: 24px;
-    color: rgb(44, 44, 44);
 }
 
 .outDiv{
